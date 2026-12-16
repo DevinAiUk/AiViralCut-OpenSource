@@ -30,3 +30,5 @@ tasks:
     command: 'bun run deploy'
     deps:
       - '~:build'
+    options:
+      runInCI: false  # Live deployment is a manual task. CI still builds the application.
