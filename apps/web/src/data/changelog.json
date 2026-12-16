@@ -1,0 +1,84 @@
+{
+  "versions": [
+    {
+      "version": "2.5",
+      "date": "2026-09-19T20:28:39.433Z",
+      "message": "docs(changelog): record v2.4 brand logo and theme launch"
+    },
+    {
+      "version": "2.4",
+      "date": "2026-09-19T20:28:12.237Z",
+      "message": "feat(branding): integrate official AiViral monogram logo and Cyber Cyan/Cobalt theme"
+    },
+    {
+      "version": "2.3",
+      "date": "2026-09-19T19:54:24.864Z",
+      "message": "docs(changelog): record retention grader launch"
+    },
+    {
+      "version": "2.2",
+      "date": "2026-09-19T19:54:18.578Z",
+      "message": "feat(retention): Implement 3-Second Algorithmic Hook Retention Grader and 1-Click Auto-Hook Optimizer"
+    },
+    {
+      "version": "2.1",
+      "date": "2026-09-19T19:03:53.897Z",
+      "message": "feat(player): resolve video visibility with 60fps canvas engine and add TikTok/Reels/Shorts safe zones with collision warnings"
+    },
+    {
+      "version": "2.0",
+      "date": "2026-09-19T18:49:08.615Z",
+      "message": "feat(ai): client-side WebGPU Whisper speech-to-text pipeline with 16kHz PCM extractor and kinetic captions"
+    },
+    {
+      "version": "1.9",
+      "date": "2026-09-19T18:30:46.704Z",
+      "message": "feat(assets): build modular asset broker hub with commercial rights gating & license manifests"
+    },
+    {
+      "version": "1.8",
+      "date": "2026-09-19T18:06:43.970Z",
+      "message": "fix(editor): resolve video playback error, add fallback visualizer, and bundle offline audio assets"
+    },
+    {
+      "version": "1.7",
+      "date": "2026-09-19T17:30:46.636Z",
+      "message": "feat: build OpenCut AI editor with vertical canvas, asset broker, local whisper captions, and 4K export"
+    },
+    {
+      "version": "1.6",
+      "date": "2026-09-19T17:04:46.124Z",
+      "message": "fix(security): pin TanStack dependencies to clean resolved versions and update lockfile"
+    },
+    {
+      "version": "1.5",
+      "date": "2026-09-19T15:34:55.857Z",
+      "message": "feat: add changelog page and implement video editor interface components"
+    },
+    {
+      "version": "1.4",
+      "date": "2026-09-19T15:21:38.720Z",
+      "message": "feat: add changelog page and join beta button"
+    },
+    {
+      "version": "1.3",
+      "date": "2026-09-19T15:21:26.953Z",
+      "message": "feat: add join beta button and changelog page"
+    },
+    {
+      "version": "1.2",
+      "date": "2026-09-19T15:08:42.598Z",
+      "message": "feat: added join beta button and changelog page"
+    },
+    {
+      "version": "1.1",
+      "date": "2026-09-19T15:07:59.572Z",
+      "message": "feat: added join beta button and changelog page"
+    },
+    {
+      "version": "1.0",
+      "date": "2026-09-19T00:00:00Z",
+      "message": "Initial Beta Release"
+    }
+  ]
+}
